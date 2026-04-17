@@ -1,0 +1,23 @@
+Dataset:
+https://www.kaggle.com/datasets/sunilthite/llm-detect-ai-generated-text-dataset
+
+API Key:
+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
+
+
+
+I develop an AI content detection system using pretrained BERT and RoBERTa models from the Hugging Facelibrary, implemented in Google Collab.
+
+I use 80% of the dataset for training and 20% for testing.
+
+Using the same dataset, I train and evaluate both the BERT model and the RoBERTa model.
+
+I generate a confusion matrix for each model.
+
+For evaluation, I measure accuracy, precision, recall, and F1-score.
+
+I conduct the entire task in accordance with the following documents:
+
+	◦Lec NLP – Transformers.pdf
+	◦BERT – 1810.04805v2.pdf
+	◦RoBERTa – 1907.11692v1.pdf
